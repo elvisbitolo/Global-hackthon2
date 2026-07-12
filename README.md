@@ -1,12 +1,10 @@
 <div align="center">
 
-# 🌾 AI Patanisho
+#  AI Patanisho
 
 ### *Where Fair Trade Meets Intelligence*
 
 **AI-powered global agricultural marketplace connecting farmers directly with buyers**
-
-Built at the **Global AI Hackathon 2026** 🏆
 
 [![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js)](https://nextjs.org)
 [![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL+Auth-3FCF8E?logo=supabase)](https://supabase.com)
@@ -17,7 +15,7 @@ Built at the **Global AI Hackathon 2026** 🏆
 
 ---
 
-## 🎯 The Problem
+## The Problem
 
 Every day, **500 million smallholder farmers** across the developing world face an unfair reality:
 
@@ -27,7 +25,7 @@ Every day, **500 million smallholder farmers** across the developing world face 
 
 The result? Farmers earn less, buyers pay more, and nobody wins except the middlemen.
 
-## 💡 The Solution
+##  The Solution
 
 **AI Patanisho** ("Patanisho" = Swahili for "Solution") is an AI-powered marketplace that eliminates the middleman and brings farmers and buyers together on a fair, transparent, and intelligent platform.
 
@@ -44,23 +42,23 @@ We use **13 AI modules** to solve every pain point in the agricultural supply ch
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
-### 🌍 For Farmers
+###  For Farmers
 - **AI-Powered Pricing** — Get fair, dynamic prices based on season, quality, demand, and bulk
 - **Crop Disease Detection** — Upload a photo of your crop, instantly identify diseases with treatment advice
 - **Smart Crop Planner** — Region and soil-aware planting recommendations to maximize yield
 - **Quality Grading** — Get your crop graded (A → C) from 5 quality factors before listing
 - **Direct Buyer Access** — No middlemen, no exploitation, just fair trade
 
-### 🛒 For Buyers
+###  For Buyers
 - **Smart Matching** — Find the best farmers near you using distance + multi-factor scoring
 - **Smart Bundles** — AI-optimized purchase bundles with cross-sell suggestions
 - **Quality Assurance** — Verified AI-graded crops you can trust
 - **Market Intelligence** — Price trends, demand forecasting, and sentiment analysis
 - **Bilingual Chatbot** — Get answers in English or Swahili, tailored to your role
 
-### 👨‍💼 For Admins
+###  For Admins
 - **Dispute Mediation** — AI-assisted conflict resolution between farmers and buyers
 - **Market Overview** — Real-time dashboard with supply, demand, and pricing analytics
 - **User Management** — Role-based access control across the platform
@@ -68,68 +66,68 @@ We use **13 AI modules** to solve every pain point in the agricultural supply ch
 
 ---
 
-## 🧠 AI Architecture — 13 Modules
+##  AI Architecture — 13 Modules
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
 │                    AI PATANISHO — AI CORE                       │
 ├─────────────────────────────────────────────────────────────────┤
 │                                                                 │
-│  📊 PRICING & MARKET          🔍 QUALITY & HEALTH               │
+│  PRICING & MARKET           QUALITY & HEALTH               │
 │  ├── Dynamic Pricing Engine    ├── Quality Grading (A→C)        │
 │  ├── Demand Forecasting        ├── Disease Detection            │
 │  ├── Market Sentiment          └── Image Analyzer               │
 │  └── Market Alerts                                                │
 │                                                                 │
-│  🤝 MATCHING & BUNDLING       🌱 PLANNING & RECOMMENDATIONS    │
+│   MATCHING & BUNDLING        PLANNING & RECOMMENDATIONS    │
 │  ├── Smart Matching Algorithm  ├── Crop Planner                 │
 │  ├── Smart Bundling            └── AI Recommendations           │
 │  └── Cross-sell Engine                                            │
 │                                                                 │
-│  💬 ASSISTANCE                🌐 LOCALIZATION                   │
+│   ASSISTANCE                 LOCALIZATION                   │
 │  ├── AI Chatbot (EN/SW)       └── i18n (16 languages)          │
 │  └── Role-Aware Responses                                       │
 │                                                                 │
 └─────────────────────────────────────────────────────────────────┘
 ```
 
-### 1. 📊 Dynamic Pricing Engine
+### 1.  Dynamic Pricing Engine
 Multi-factor pricing algorithm considering **season**, **quality grade**, **demand index**, **bulk quantity**, and **regional market conditions**. Generates real-time fair prices for every listing.
 
-### 2. 🎯 Smart Matching Algorithm
+### 2.  Smart Matching Algorithm
 Uses **Haversine distance** calculation + multi-factor scoring (price, quality, distance, reliability) to match buyers with the best-fit farmers.
 
-### 3. 📈 Demand Forecasting
+### 3.  Demand Forecasting
 **6-month seasonal predictions** with confidence intervals for 15+ crops across regions. Helps farmers plan and buyers source.
 
-### 4. 🤖 AI Recommendations
+### 4.  AI Recommendations
 Role-specific suggestions: planting tips for farmers, sourcing strategies for buyers, market insights for admins.
 
-### 5. 🔔 Market Alerts
+### 5.  Market Alerts
 Real-time price and supply alerts for 15+ crops. Never miss a price spike or shortage.
 
-### 6. 📦 Smart Bundling
+### 6.  Smart Bundling
 AI-optimized purchase bundles combining complementary crops with cross-sell suggestions for maximum value.
 
-### 7. ✅ Quality Grading
+### 7.  Quality Grading
 Automated **A / B+ / B / C+ / C** grading from 5 quality factors: color, size, uniformity, freshness, and defect-free ratio.
 
-### 8. 🦠 Disease Detection
+### 8.  Disease Detection
 Upload a crop photo → **image analysis + 12-disease knowledge base** → instant diagnosis with treatment recommendations.
 
-### 9. 🌱 Crop Planner
+### 9.  Crop Planner
 Region-aware, soil-aware, water-aware, and budget-aware planting recommendations to maximize farmer income.
 
-### 10. 📉 Market Sentiment
+### 10.  Market Sentiment
 **Bullish / Bearish** analysis with confidence scores. Understand where the market is heading.
 
-### 11. 💬 AI Chatbot
+### 11.  AI Chatbot
 **Bilingual** (English/Swahili) role-aware assistant. Ask about prices, get advice, resolve issues.
 
-### 12. 🖼️ Image Analyzer
+### 12.  Image Analyzer
 **Canvas API** pixel analysis for crop health scoring. No external API needed — runs entirely in-browser.
 
-### 13. 🌐 i18n System
+### 13.  i18n System
 Full internationalization across **16 languages**: English, Swahili, French, Spanish, Portuguese, Arabic, Chinese, Hindi, Japanese, Korean, German, Italian, Turkish, Thai, Indonesian, Vietnamese.
 
 ---
@@ -148,7 +146,7 @@ Full internationalization across **16 languages**: English, Swahili, French, Spa
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -192,11 +190,11 @@ Run the SQL scripts in `database/` against your Supabase project to create the 6
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) 🎉
+Open [http://localhost:3000](http://localhost:3000) 
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 ai-patanisho/
@@ -244,7 +242,7 @@ ai-patanisho/
 
 ---
 
-## 🗄️ Database Schema
+##  Database Schema
 
 6 core tables powered by **Supabase PostgreSQL** with **Row Level Security**:
 
@@ -261,7 +259,7 @@ All tables enforce **RLS policies** ensuring users can only access their own dat
 
 ---
 
-## 🔌 API Endpoints
+##  API Endpoints
 
 20 API routes handling:
 
@@ -276,7 +274,7 @@ All tables enforce **RLS policies** ensuring users can only access their own dat
 
 ---
 
-## 📸 Screenshots
+##  Screenshots
 
 > *Screenshots coming soon — see the [DEMO.md](DEMO.md) for a guided walkthrough*
 
@@ -290,9 +288,9 @@ All tables enforce **RLS policies** ensuring users can only access their own dat
 
 ---
 
-## 👥 Team
+##  Team
 
-Built with ❤️ at the **Global AI Hackathon 2026**
+Built with  at the **Global AI Hackathon 2026**
 
 | Name | Role |
 |---|---|
@@ -300,7 +298,7 @@ Built with ❤️ at the **Global AI Hackathon 2026**
 
 ---
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - **Supabase** — For making backend-as-a-service actually enjoyable
 - **Next.js** — The React framework that just works
@@ -310,7 +308,7 @@ Built with ❤️ at the **Global AI Hackathon 2026**
 
 ---
 
-## 📄 License
+##  License
 
 MIT License — see [LICENSE](LICENSE) for details.
 
@@ -318,7 +316,7 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 <div align="center">
 
-**Built for the 500 million farmers worldwide who deserve fair trade.** 🌾
+**Built for the 500 million farmers worldwide who deserve fair trade.** 
 
 *AI Patanisho — Where Fair Trade Meets Intelligence*
 
